@@ -1,4 +1,4 @@
-![](https://files.slack.com/files-tmb/T039P7U66-F012R0R9QGJ-a59b187ef2/temp_720.jpg)
+![](https://github.com/pje1740/cart_savior/blob/master/flask/static/images/team_banner.jpg?raw=true)
 채우면 채울수록 무서운 것은?  
   
 한 번이라도, [카트]라고 생각해 본 적 있나요? 
