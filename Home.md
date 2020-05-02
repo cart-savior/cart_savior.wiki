@@ -25,8 +25,8 @@
 4. [회고](https://github.com/pje1740/cart_savior/wiki/%ED%9A%8C%EA%B3%A0)
 
 ## 팀 소개
-1. 박소현 (Park So Hyun) / 역할: Python Flask 개발, 깃헙 관리
-2. 임지영
-3. 정다현
+1. 박소현 (sohpark)
+2. 임지영 (jilim)
+3. 정다현 (dachung)
 
 
