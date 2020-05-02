@@ -16,8 +16,7 @@
 소소하지만 확실하게 당신의 장보기를 도와줄 수 있습니다. 
 
 ## 팀 소개
-1. 박소현 (Park So Hyun)
-   역할: Python Flask 개발, 깃헙 관리
+1. 박소현 (Park So Hyun) / 역할: Python Flask 개발, 깃헙 관리
 2. 임지영
 3. 정다현
 
