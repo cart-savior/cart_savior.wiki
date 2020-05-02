@@ -2,6 +2,10 @@
 - 반응형 디자인 (PC / Tablet & Mobile)
 - 크로스 브라우징 : ie9+ / Chrome / Safari / Firefox
 
+## Breakpoints
+- PC : min 769px
+- Mobile : min 320px max 768px
+
 ## UI ProtoType
 ### 1. 메인
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/0f1cd42c-4be5-4019-a6f0-5121a1efcfaa/.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200502%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200502T042810Z&X-Amz-Expires=86400&X-Amz-Signature=9af7fc76863f13a377af9e8d9c827363cce311dadaed36692514ffe2e2bafd4c&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22.png%22)
