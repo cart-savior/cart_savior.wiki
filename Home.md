@@ -7,13 +7,22 @@
 카트 구세주 서비스 **CART SAVIOR**
 
 
-## 서비스 개요
-내가 방금 마트에서 집어든 양파, 이 가격이면 싼 걸까? 비싼 걸까? 결국 엄마한테 물어보지 않으면 모를 농수산물 가격. 이제 그럴 땐 핸드폰을 꺼내서 `카트 세이버`에 검색하세요. 쌀 500g,
+0. [Home](https://github.com/pje1740/cart_savior/wiki)
 
-## 서비스 기획의도
-우리가 사고 싶은 컴퓨터, 새로 나온 운동화 같은 것들은 가격 비교가 쉽죠. 
-그런데 오늘 저녁 식재료로 들어갈 토마토. 정부에서 정한 공시가격은 얼마일까요?
-소소하지만 확실하게 당신의 장보기를 도와줄 수 있습니다. 
+1. 서비스
+- [서비스 상세](https://github.com/pje1740/cart_savior/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
+- [사용 가이드](https://github.com/pje1740/cart_savior/wiki/%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [기술 상세](https://github.com/pje1740/cart_savior/wiki/%EA%B8%B0%EC%88%A0-%EC%83%81%EC%84%B8)
+
+2. 디자인
+- [BI](https://github.com/pje1740/cart_savior/wiki/BI)
+- [UI/UX](https://github.com/pje1740/cart_savior/wiki/UI-UX)
+
+3. 협업
+- [협업 컨벤션](https://github.com/pje1740/cart_savior/wiki/%ED%98%91%EC%97%85-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [프로젝트 참여자](https://github.com/pje1740/cart_savior/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)
+
+4. [회고](https://github.com/pje1740/cart_savior/wiki/%ED%9A%8C%EA%B3%A0)
 
 ## 팀 소개
 1. 박소현 (Park So Hyun) / 역할: Python Flask 개발, 깃헙 관리
