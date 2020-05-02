@@ -24,7 +24,7 @@
 
 4. [회고](https://github.com/pje1740/cart_savior/wiki/%ED%9A%8C%EA%B3%A0)
 
-## 팀 소개
+### Who Are We
 1. 박소현 (sohpark)
 2. 임지영 (jilim)
 3. 정다현 (dachung)
