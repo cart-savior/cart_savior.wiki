@@ -18,7 +18,7 @@
 #### 2. 디자인
 - [BI](https://github.com/pje1740/cart_savior/wiki/BI)
 - [UI/UX](https://github.com/pje1740/cart_savior/wiki/UI-UX)
-- [리소스] (https://github.com/pje1740/cart_savior/wiki/resource)
+- [리소스] (https://github.com/pje1740/cart_savior/wiki/%EB%A6%AC%EC%86%8C%EC%8A%A4)
 
 #### 3. 협업
 - [개발일지](https://github.com/pje1740/cart_savior/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
