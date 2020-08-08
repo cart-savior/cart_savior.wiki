@@ -33,4 +33,6 @@
 2. 임지영 (jilim)
 3. 정다현 (dachung)
 
+### Ainize 로 배포 링크
+[![Run on Ainize](https://ainize.ai/static/images/run_on_ainize_button.svg)](https://ainize.web.app/redirect?git_repo=github.com/minho-comcom-ai/cart_savior)
 
